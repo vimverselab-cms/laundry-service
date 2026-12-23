@@ -1,0 +1,88 @@
+{
+  "title": "Bhaaj Laundry — laundry pickup and dry cleaning in Dhaka",
+  "description": "Laundry and dry-clean pickup in Dhaka. Count your garments, see an estimate, choose a pickup round and send the request on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7691101/pexels-photo-7691101.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Bhaaj Laundry — laundry pickup and dry cleaning in Dhaka",
+    "description": "Laundry and dry-clean pickup in Dhaka. Count your garments, see an estimate, choose a pickup round and send the request on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "#business",
+        "name": "Bhaaj Laundry",
+        "description": "Laundry and dry-clean pickup in Dhaka. Count your garments, see an estimate, choose a pickup round and send the request on WhatsApp.",
+        "telephone": "+8801817807594",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House 27, Road 9/A, Dhanmondi",
+          "addressLocality": "Dhaka",
+          "postalCode": "1209",
+          "addressCountry": "BD"
+        },
+        "openingHours": [
+          "Sa-Th 08:00-22:00",
+          "Fr 14:00-22:00"
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Wash and fold",
+        "areaServed": "Dhaka",
+        "provider": {
+          "@id": "#business"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Wash and iron",
+        "areaServed": "Dhaka",
+        "provider": {
+          "@id": "#business"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Dry cleaning",
+        "areaServed": "Dhaka",
+        "provider": {
+          "@id": "#business"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Steam pressing",
+        "areaServed": "Dhaka",
+        "provider": {
+          "@id": "#business"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Shoe and bag care",
+        "areaServed": "Dhaka",
+        "provider": {
+          "@id": "#business"
+        }
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFDFD\">"
+  ]
+}

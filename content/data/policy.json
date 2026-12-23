@@ -1,0 +1,275 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Bhaaj Laundry",
+  "link2": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Pricing",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Policies",
+  "text4": "What happens to your clothes, your details and your money, in plain words.",
+  "text5": "Privacy",
+  "text6": "Terms",
+  "text7": "Damage & liability",
+  "text8": "Delivery",
+  "text9": "Privacy",
+  "text10": "This site has no server that stores your order. Your basket and saved details stay in this browser. We receive your name, phone, address and clothes list only when you press send in WhatsApp.",
+  "text11": "We use them to collect, clean and return your clothes. The rider sees your name, phone and address. Ask us on WhatsApp to correct or delete them.",
+  "text12": "Clear what is saved here",
+  "text13": "Use “Clear my saved details” on the pickup page and “Clear basket” in the price list, or clear the site data in your browser.",
+  "text14": "Terms",
+  "text15": "A pickup is a request until we confirm it on WhatsApp. Prices on this site are an estimate from the counts you enter.",
+  "text16": "We count the pieces with you at pickup or at the counter. Our count sheet is the one we work from.",
+  "text17": "We send the final bill before cleaning starts. You can still say no, and we return the clothes. The area charge applies.",
+  "text18": "Large items are priced after inspection.",
+  "text19": "Turnaround times are usual times, not a guarantee.",
+  "text20": "We can decline clothes that are unsafe to handle or likely to be damaged by cleaning.",
+  "text21": "Payment",
+  "text22": "Pay by cash or mobile banking on delivery. The website never asks for payment.",
+  "text23": "Damage & liability",
+  "text24": "We check clothes at pickup and before cleaning. If we see a weak seam, loose beads or a set stain, we tell you first.",
+  "text25": "Tell us within 24 hours",
+  "text26": "If a piece is missing, damaged or not clean, message us within 24 hours of delivery with your reference and a photo. Please keep the tag on and do not wash it again.",
+  "text27": "How we settle it",
+  "text28": "Not clean enough: we clean it again free of charge, once.",
+  "text29": "Missing: we trace it for up to 7 days, then settle the claim.",
+  "text30": "Damaged by our work: we repair it, or pay up to 10 times the cleaning charge for that piece.",
+  "text31": "What we cannot cover",
+  "text32": "Stains, fading, shrinkage or weak fabric that were there before or come from normal wear.",
+  "text33": "Damage caused by a wrong or missing care label.",
+  "text34": "Cash, jewellery and other things left in pockets. We return what we find.",
+  "text35": "Loose buttons, beads and trim that we warned you about.",
+  "text36": "This is sample text. It does not limit any right you have under Bangladeshi consumer law.",
+  "text37": "Delivery",
+  "text38": "One area charge covers pickup and delivery. The pickup page shows it, along with the order amount that makes it free.",
+  "text39": "Rounds are two hours long. The rider calls when close.",
+  "text40": "There is no Friday morning round.",
+  "text41": "If nobody is home, we try once more in the next round. After that a second area charge may apply.",
+  "text42": "Count the pieces with the rider before you sign.",
+  "text43": "We keep uncollected clothes for 30 days and message you before that ends.",
+  "text44": "The laundry chair can be a chair again.",
+  "link8": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text45": "Laundry and dry cleaning for Dhaka homes and offices. Counted with you, checked by us.",
+  "text46": "Services",
+  "link9": {
+    "text": "Wash & Fold",
+    "href": "/service?id=wash-fold",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Wash & Iron",
+    "href": "/service?id=wash-iron",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Dry Clean",
+    "href": "/service?id=dry-clean",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Steam Press",
+    "href": "/service?id=steam-press",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Shoe & Bag Care",
+    "href": "/service?id=shoe-bag",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Corporate & Bulk",
+    "href": "/service?id=corporate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Plan",
+  "link15": {
+    "text": "Price list",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Book a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Areas and charges",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Turnaround",
+    "href": "/#turnaround",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text48": "Policies",
+  "link20": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Damage and liability",
+    "href": "/policy#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "Contact",
+  "link24": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "Cash",
+  "text51": "bKash",
+  "text52": "Nagad",
+  "text53": "Pay on delivery",
+  "text54": "Bhaaj Laundry",
+  "link25": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Pricing",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text55": "Your basket",
+  "text56": "Stain or fabric question? Ask us"
+}

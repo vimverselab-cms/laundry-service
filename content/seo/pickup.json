@@ -1,0 +1,31 @@
+{
+  "title": "Book a laundry pickup — Bhaaj Laundry",
+  "description": "Review your basket, choose a pickup round and return day, and send the request on WhatsApp. No online payment.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7691101/pexels-photo-7691101.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Book a laundry pickup — Bhaaj Laundry",
+    "description": "Review your basket, choose a pickup round and return day, and send the request on WhatsApp. No online payment.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Book a laundry pickup — Bhaaj Laundry",
+    "description": "Review your basket, choose a pickup round and return day, and send the request on WhatsApp. No online payment."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFDFD\">"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "siteName": "Bhaaj Laundry",
+  "titleTemplate": "%s · Bhaaj Laundry",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Bhaaj Laundry",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

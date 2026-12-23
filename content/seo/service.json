@@ -1,0 +1,49 @@
+{
+  "title": "Laundry service and rates — Bhaaj Laundry",
+  "description": "What is included, garment rates, turnaround and care notes for one laundry service.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/7691101/pexels-photo-7691101.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Laundry service and rates — Bhaaj Laundry",
+    "description": "What is included, garment rates, turnaround and care notes for one laundry service.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Laundry and dry cleaning",
+    "areaServed": "Dhaka",
+    "provider": {
+      "@type": "LocalBusiness",
+      "@id": "#business",
+      "name": "Bhaaj Laundry",
+      "description": "Laundry and dry-clean pickup in Dhaka. Count your garments, see an estimate, choose a pickup round and send the request on WhatsApp.",
+      "telephone": "+8801817807594",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House 27, Road 9/A, Dhanmondi",
+        "addressLocality": "Dhaka",
+        "postalCode": "1209",
+        "addressCountry": "BD"
+      },
+      "openingHours": [
+        "Sa-Th 08:00-22:00",
+        "Fr 14:00-22:00"
+      ]
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FCFDFD\">"
+  ]
+}

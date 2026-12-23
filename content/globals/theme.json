@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#18A5A0",
+    "primaryContrast": "#06202B",
+    "background": "#FCFDFD",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EAF3F6",
+    "text": "#132A3B",
+    "muted": "#4A6373",
+    "border": "#DCE8EC"
+  },
+  "fonts": {
+    "heading": "'Manrope', 'Hind Siliguri', sans-serif",
+    "body": "'Inter', 'Hind Siliguri', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

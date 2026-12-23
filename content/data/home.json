@@ -1,0 +1,382 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Bhaaj Laundry",
+  "link2": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Pricing",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Count the clothes. We carry the bag.",
+  "text4": "Laundry and dry cleaning for homes and offices in Dhaka. Add your garments, see an estimate, and pick a time for us to collect.",
+  "text5": "Quick estimate",
+  "text6": "Wash and iron, tap to add",
+  "text7": "Shirt",
+  "text8": "Panjabi",
+  "text9": "Bed sheet",
+  "link8": {
+    "text": "See every garment",
+    "href": "#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Estimated total",
+  "link9": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.pexels.com/photos/7691101/pexels-photo-7691101.jpeg?auto=compress&cs=tinysrgb&w=760&h=900&fit=crop",
+    "alt": "Stack of clean white folded towels",
+    "title": null,
+    "width": 760,
+    "height": 900,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "https://images.pexels.com/photos/28576622/pexels-photo-28576622.jpeg?auto=compress&cs=tinysrgb&w=420&h=420&fit=crop",
+    "alt": "White shirt on a hanger after pressing",
+    "title": null,
+    "width": 420,
+    "height": 420,
+    "loading": "eager"
+  },
+  "text11": "48h",
+  "text12": "48 hour turnaround",
+  "text13": "for most washing, subject to load",
+  "text14": "Six ways to get it off your chair",
+  "text15": "Pick a service to see what is included, what is not, and the rate for each garment.",
+  "text16": "Work out the price first",
+  "text17": "Choose a service, then add garments. You can mix services in one basket.",
+  "text18": "By garment",
+  "text19": "By the kilo",
+  "text20": "Your estimate",
+  "text21": "0 items",
+  "text22": "Express, 24 hours",
+  "text23": "For wash and press items",
+  "text24": "Pickup area",
+  "text25": "Choose your area",
+  "text26": "Add-ons for the whole order",
+  "link10": {
+    "text": "Choose a pickup time",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text27": "Clear basket",
+  "text28": "Final bill confirmed after counting and checking.",
+  "text29": "How long it takes",
+  "text30": "Counted from pickup, and subject to load. Rainy weeks and the days before Eid run slower. We tell you on WhatsApp if your order needs more time.",
+  "text31": "24h",
+  "text32": "Express",
+  "text33": "Wash and press items, for an extra charge.",
+  "text34": "48h",
+  "text35": "Standard",
+  "text36": "Wash and fold, wash and iron, steam press.",
+  "text37": "72h",
+  "text38": "Dry clean",
+  "text39": "Suits, silk, wool and winter wear.",
+  "image3": {
+    "src": "https://images.pexels.com/photos/13432280/pexels-photo-13432280.jpeg?auto=compress&cs=tinysrgb&w=800&h=960&fit=crop",
+    "alt": "Paper bags being handed over at a front door",
+    "title": null,
+    "width": 800,
+    "height": 960,
+    "loading": "lazy"
+  },
+  "text40": "From your door and back",
+  "text41": "Book",
+  "text42": "Choose garments, area and a two-hour round. Send the request on WhatsApp.",
+  "text43": "We collect",
+  "text44": "The rider counts the pieces with you and notes stains or loose buttons.",
+  "text45": "Wash and check",
+  "text46": "We sort, clean and check each piece, then confirm the final bill.",
+  "text47": "Delivered",
+  "text48": "Folded or on hangers, in a clean bag. Count it with the rider and pay.",
+  "text49": "Our own care label",
+  "text50": "Every garment has one. This is ours: what we do with your clothes, and where the limits are.",
+  "link11": {
+    "text": "Read damage and liability",
+    "href": "/policy#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text51": "ভাঁজ",
+  "text52": "Delicates on their own",
+  "text53": "Silk, wool and anything loose goes in a mesh bag or a separate wash.",
+  "text54": "No chlorine bleach by default",
+  "text55": "We ask before using any bleach, and only on plain white cotton.",
+  "text56": "Stains checked first",
+  "text57": "We look at each stain, tell you what may stay, then treat it.",
+  "text58": "Clean drums and bags",
+  "text59": "Drums are rinsed between customers. Clean clothes never go back in the pickup bag.",
+  "text60": "Tell us within 24 hours",
+  "text61": "Report a missing or damaged piece within a day of delivery so we can trace it.",
+  "text62": "Where we collect",
+  "text63": "One charge covers pickup and delivery. It is free on bigger orders. There is no Friday morning round.",
+  "text64": "Customer reviews",
+  "text65": "They called before touching my mother’s katan saree, showed me the weak fold on video, and sent it back clean with the fold line gone.",
+  "text66": "Farhana, Dhanmondi. Dry clean",
+  "text67": "Eleven office shirts every Saturday. The collars come back flat, which my old place never managed.",
+  "text68": "Imran, Banani. Wash and iron",
+  "text69": "One towel went missing. I messaged the same evening and it came with the next round.",
+  "text70": "Nusrat, Mirpur. Wash and fold",
+  "text71": "Good job on the sneakers. The soles are lighter, not new, and they had told me that.",
+  "text72": "Rafi, Uttara. Shoe care",
+  "text73": "Sample reviews for this theme.",
+  "text74": "Before you hand over the bag",
+  "text75": "Something else on your mind?",
+  "link12": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text76": "Is the estimate the final price?",
+  "text77": "No. It adds up the counts you enter. We count and check the clothes, then confirm the bill on WhatsApp before cleaning starts.",
+  "text78": "Do I pay on this website?",
+  "text79": "No. The site takes no payment. Pay by cash or mobile banking when the clothes come back.",
+  "text80": "Is my pickup booked when I press send?",
+  "text81": "Not yet. It is a request until we reply on WhatsApp with a yes or another time.",
+  "text82": "Can you remove every stain?",
+  "text83": "No. Fresh stains often come out. Old ink, turmeric and oil may only fade. Tell us what caused it.",
+  "text84": "Do you wash my clothes with other people’s?",
+  "text85": "No. Each order is washed on its own. Very small loads may take longer because of that.",
+  "text86": "How are blankets and curtains priced?",
+  "text87": "By size, weight and fabric, after we see them. Add them to the basket so the rider brings a big bag.",
+  "text88": "What if something is lost or damaged?",
+  "text89": "Tell us within 24 hours of delivery with a photo. The liability page explains how we check and settle a claim.",
+  "text90": "Can I get it back the same day?",
+  "text91": "No. Express takes about 24 hours and covers wash and press items only.",
+  "text92": "The laundry chair can be a chair again.",
+  "link13": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text93": "Laundry and dry cleaning for Dhaka homes and offices. Counted with you, checked by us.",
+  "text94": "Services",
+  "link14": {
+    "text": "Wash & Fold",
+    "href": "/service?id=wash-fold",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Wash & Iron",
+    "href": "/service?id=wash-iron",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Dry Clean",
+    "href": "/service?id=dry-clean",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Steam Press",
+    "href": "/service?id=steam-press",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Shoe & Bag Care",
+    "href": "/service?id=shoe-bag",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Corporate & Bulk",
+    "href": "/service?id=corporate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Plan",
+  "link20": {
+    "text": "Price list",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Book a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Areas and charges",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Turnaround",
+    "href": "/#turnaround",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text96": "Policies",
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Damage and liability",
+    "href": "/policy#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text97": "Contact",
+  "link29": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Cash",
+  "text99": "bKash",
+  "text100": "Nagad",
+  "text101": "Pay on delivery",
+  "text102": "Bhaaj Laundry",
+  "link30": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Pricing",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text103": "Your basket",
+  "text104": "Stain or fabric question? Ask us"
+}

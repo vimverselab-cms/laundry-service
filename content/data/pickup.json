@@ -1,0 +1,296 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Bhaaj Laundry",
+  "link2": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Pricing",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Book a pickup",
+  "text4": "Check the count, choose a round and send it to us on WhatsApp. No payment here.",
+  "text5": "Your clothes",
+  "text6": "No clothes added yet",
+  "text7": "Use the two lists below, or browse the full price list.",
+  "link8": {
+    "text": "See the price list",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Service",
+  "text9": "Garment",
+  "text10": "Add",
+  "text11": "Pickup and return",
+  "text12": "Pickup area",
+  "text13": "Choose your area",
+  "text14": "Choose your area to see its rounds.",
+  "text15": "Pickup day",
+  "text16": "Pickup round, Dhaka time",
+  "text17": "Return",
+  "text18": "Same round, usual time",
+  "text19": "As soon as it is ready",
+  "text20": "A day I choose",
+  "text21": "In the same round",
+  "text22": "Return day",
+  "text23": "Your details",
+  "text24": "Clear my saved details",
+  "text25": "Name",
+  "text26": "Mobile number",
+  "text27": "Full address",
+  "text28": "Landmark (optional)",
+  "text29": "Floor and lift (optional)",
+  "text30": "Instructions (optional)",
+  "text31": "I understand this is an estimate. The final bill comes after the clothes are counted and checked, and you may contact me about this pickup.",
+  "text32": "Send request on WhatsApp",
+  "text33": "Read the",
+  "link9": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text34": "and",
+  "link10": {
+    "text": "damage and liability",
+    "href": "/policy#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "0/4",
+  "text36": "Your estimate",
+  "text37": "0 items",
+  "text38": "Express, 24 hours",
+  "text39": "For wash and press items",
+  "text40": "Add-ons for the whole order",
+  "text41": "Final bill confirmed after counting and checking.",
+  "text42": "Estimated",
+  "text43": "Send request",
+  "text44": "The laundry chair can be a chair again.",
+  "link11": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text45": "Laundry and dry cleaning for Dhaka homes and offices. Counted with you, checked by us.",
+  "text46": "Services",
+  "link12": {
+    "text": "Wash & Fold",
+    "href": "/service?id=wash-fold",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Wash & Iron",
+    "href": "/service?id=wash-iron",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Dry Clean",
+    "href": "/service?id=dry-clean",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Steam Press",
+    "href": "/service?id=steam-press",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Shoe & Bag Care",
+    "href": "/service?id=shoe-bag",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Corporate & Bulk",
+    "href": "/service?id=corporate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Plan",
+  "link18": {
+    "text": "Price list",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Book a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Areas and charges",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Turnaround",
+    "href": "/#turnaround",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text48": "Policies",
+  "link23": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Damage and liability",
+    "href": "/policy#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "Contact",
+  "link27": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "Cash",
+  "text51": "bKash",
+  "text52": "Nagad",
+  "text53": "Pay on delivery",
+  "text54": "Bhaaj Laundry",
+  "link28": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Pricing",
+    "href": "/#estimator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Book pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text55": "Your basket",
+  "text56": "Stain or fabric question? Ask us"
+}
